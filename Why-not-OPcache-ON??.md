@@ -5,7 +5,7 @@ Turning on `OPcache` or having better hardware and setups will lead to higher RP
 Since some frameworks need adjusting `OPcache` settings to work well, and some of them are unstable or incompatible (which leads to lower rates for longer periods), this makes the results `less reliable and not consistent`!
 
 
-This project can also be utilized to test developers' projects within their fully customized environments, for thorough debugging, performance optimization, compatibility, and internal benchmarking purposes to ensure seamless integration and functionality.
+This project can also be utilized to test developers' projects within their fully customized environments, for thorough debugging, performance optimization, compatibility, and internal benchmarking purposes to ensure seamless integration and functionality, so feel free to share your own results based on your own custom environment.
 
 To have a demonstration of OPcache ON/OFF, make sure to check the video below
 
